@@ -1,0 +1,4 @@
+﻿.venv/
+downloads/
+results.jsonl
+__pycache__/
