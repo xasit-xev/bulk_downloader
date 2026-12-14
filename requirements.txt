@@ -1,2 +1,27 @@
-﻿aiohttp
-aiofiles
+﻿
+# ==========================================
+# Resilient Bulk URL Downloader
+# Python Dependencies
+# ==========================================
+
+# Asynchronous HTTP client
+# Handles HTTP requests, connections, sessions, and timeouts
+aiohttp>=3.10.0,<4.0.0
+
+# Asynchronous file handling
+# Reads and writes downloaded files without blocking the event loop
+aiofiles>=24.1.0,<26.0.0
+
+# ==========================================
+# Built-in Python Modules (No Installation Required)
+# ==========================================
+
+# asyncio     - Asynchronous programming and task management
+# hashlib     - SHA256 URL hashing for filenames
+# json        - JSONL result logging
+# time        - Request execution time measurement
+# statistics - Average and performance calculations
+# random      - Random URL selection and mixing
+# os          - Directory and file management
+# pathlib     - File and directory paths
+# ==========================================
