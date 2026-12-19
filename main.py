@@ -19,7 +19,6 @@ urls = [
 ]
 
 
-# 1. Download one URL
 async def download(url, session):
 
     name = hashlib.sha256(url.encode()).hexdigest() + ".txt"
@@ -35,7 +34,6 @@ async def download(url, session):
         return response.status, len(data)
 
 
-# 2. Process URLs with retries
 async def process(url, session):
 
     start = time.time()
@@ -71,7 +69,6 @@ async def process(url, session):
         await file.write(json.dumps(result) + "\n")
 
 
-# 3. Worker
 async def worker(queue, session, semaphore):
 
     while True:
@@ -83,7 +80,6 @@ async def worker(queue, session, semaphore):
         queue.task_done()
 
 
-# 4. Main
 async def main():
 
     os.makedirs("downloads", exist_ok=True)
